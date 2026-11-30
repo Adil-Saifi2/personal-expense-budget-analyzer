@@ -36,7 +36,7 @@ University students on a fixed monthly allowance often lose track of spending on
 **Requirements:** Python 3.8+ (standard library only, no installs needed)
 
 ```bash
-git clone https://github.com/<your-username>/personal-expense-budget-analyzer.git
+git clone https://github.com/Adil-Saifi2/personal-expense-budget-analyzer.git
 cd personal-expense-budget-analyzer
 python budget_analyser.py
 ```
